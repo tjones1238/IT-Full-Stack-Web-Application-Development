@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ByteHub Repair Contact Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        form {
+            width: 400px;
+        }
+
+        fieldset {
+            margin-bottom: 15px;
+            padding: 15px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .radio-group,
+        .checkbox-group {
+            margin-top: 10px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 15px;
+        }
+
+        .required {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bytehub Repair Contact Form</h1>
+    </header>
+
+    <main>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Customer Information</legend>
+
+                <label for="name">
+                    Name <span class="required">*</span>
+                </label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">
+                    Email <span class="required">*</span>
+                </label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="subject">
+                    Phone Issue <span class="required">*</span>
+                </label>
+                <input type="text" id="subject" name="subject" required>
+
+                <label for="message">
+                    Describe the Problem <span class="required">*</span>
+                </label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Repair Details</legend>
+
+                <label for="priority">Repair Priority</label>
+                <select id="priority" name="priority">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+
+                <div class="radio-group">
+                    <p>Preferred Contact Method</p>
+
+                    <input type="radio" id="email-contact" name="contact-method" value="email">
+                    <label for="email-contact">Email</label>
+
+                    <input type="radio" id="phone-contact" name="contact-method" value="phone">
+                    <label for="phone-contact">Phone</label>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="subscribe" name="subscribe">
+
+                    <label for="subscribe">
+                        Receive repair updates and promotions
+                    </label>
+                </div>
+
+            </fieldset>
+
+            <button type="submit">Submit Repair Request</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Contact Us Today!</p>
+    </footer>
+
+</body>
+</html>
